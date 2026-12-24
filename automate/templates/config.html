@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>Mauro</title>
+
+</head>
+<body>
+
+    <form action='' method="POST">
+
+        <ul>
+            {% for app in dadosJson["cadastrados"]%}
+                <li>
+                <label>
+                    <input type="checkbox" name="apps" value="{{app['nome']}}" {% if app["nome"] in checkboxesMarcadas %}checked{% endif %}>{{app["nome"]}}
+                    <button type="submit" value="{{app['nome']}}" name="delete">Excluir</button><br>
+                </label>
+                </li>
+            {% endfor %}
+        </ul>
+        <!-- <label><input type="checkbox" name="apps" value="calculadora" {% if 'calculadora' in checkboxesMarcadas %}checked{% endif %}>Abrir Calculadora</input><br></label>
+        <label><input type="checkbox" name="apps" value="edge" {% if 'edge' in checkboxesMarcadas %}checked{% endif %}>Abrir Edge</input><br></label> -->
+
+
+        <button type="submit" name="enviar">Enviar</button>
+
+        <a href="/cadastrar">Cadastrar</a>
+
+
+        {% if sublime %}
+            <p>Iremos abrir o sublime</p>
+        {% endif %}
+        {% if calculadora%}
+            <p>Iremos abrir a calculadora</p>
+        {% endif %}
+        {% if dw %}
+            <p>Iremos abrir a pasta Conteúdo DW</p>
+        {% endif %}
+
+
+
+        <!-- <button type="button" name="sublime">Abrir sublime</button> -->
+
+
+    </form>
+
+
+</body>
+</html>

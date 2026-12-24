@@ -1,0 +1,18 @@
+{
+    "cadastrados": [
+        {
+            "nome": "steam",
+            "tipo": "padrao",
+            "url": "steam"
+        },
+        {
+            "nome": "spotify",
+            "tipo": "site",
+            "url": "https://open.spotify.com/"
+        }
+    ],
+    "salvos": {
+        "padrao": [],
+        "site": []
+    }
+}
